@@ -1,4 +1,4 @@
-package LPR2P2;
+package LPRPII.src;
 
 public class Aluno{
     private String nome;
